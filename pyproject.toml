@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lt-entity-check"
+version = "0.1.0"
+description = "Check one saved Lithuanian legal entity code offline."
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["lithuania", "legal-entity", "checksum", "modulus-11", "identifier", "offline"]
+readme = "README.md"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/lt-entity-check"
+Issues = "https://github.com/bde-labs/lt-entity-check/issues"
+
+[project.scripts]
+lt-entity-check = "lt_entity_check.cli:main"
+
+[tool.setuptools]
+packages = ["lt_entity_check"]
